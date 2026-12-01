@@ -151,8 +151,3 @@ This project builds upon and integrates several outstanding open-source reposito
 * [Segment Anything (SAM)](https://github.com/facebookresearch/segment-anything)
 * [SAM 3](https://github.com/facebookresearch/sam3)
 
-## 📄 License & Citation
-
-* This project is distributed under the license specified in the `LICENSE` file.
-* If you find this repository helpful for your research, please consider giving it a ⭐️ **Star**!
-
