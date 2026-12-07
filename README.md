@@ -105,7 +105,7 @@ dataset/
 
 * **`train/` & `val/`**: Cropped `1024 × 1024` RGB patches (`images/`) paired with identically named binary canopy masks (`masks/`).
 * **`test/`**: Full-scene plot orthomosaics and global ground-truth masks stored directly without subfolders for full-scene sliding-window evaluation.
-* **`P4/`**: Zhangzhou Plot 4 orchard data used for downstream phenotypic trait extraction and exploratory yield prediction (standalone segmentation test results on `P4` are not separately reported in the paper).
+* **`P4/`**: Zhangzhou Plot 4 orchard data used for downstream phenotypic trait extraction and exploratory yield prediction.
 * **GeoTIFF & 3D Point Clouds**: Due to GitHub Releases file size limits, `dataset.zip` contains `.png` imagery and masks only. Raw GeoTIFF orthomosaics (`.tif`) and 3D `.las` point clouds are available upon reasonable request.
 
 ## 🚀 Quick Start
