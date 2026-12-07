@@ -82,6 +82,32 @@ Download the required pretrained weights and place them in the designated direct
 * YOLO pretrained/custom weights (`*.pt`)
 * SAM / SAM 3 pretrained checkpoints
 
+## 📦 Dataset
+
+The official UAV citrus orchard dataset (`dataset.zip`, ~1.69 GB) is hosted on [**GitHub Releases**](https://github.com/linyifan0311-tech/MCSC-SAM/releases). Please download `dataset.zip` under **Assets** (rather than the auto-generated `Source code` archives) and extract it to the repository root:
+
+```text
+dataset/
+├── cross-plot/
+│   ├── train/
+│   │   ├── images/              # 1024×1024 RGB patches
+│   │   └── masks/               # Pixel-aligned binary canopy masks
+│   ├── val/
+│   │   ├── images/              # Validation RGB patches
+│   │   └── masks/               # Corresponding binary canopy masks
+│   └── test/
+│       ├── P1.png               # Full-scene orthomosaic for end-to-end evaluation
+│       └── P1_real_mask.png     # Full-scene ground-truth binary mask
+├── cross-region/                # Same train/val (patches) and test (full-scene) layout
+├── cross-time/                  # Same train/val (patches) and test (full-scene) layout
+└── P4/                          # Plot 4 data used for downstream yield prediction
+```
+
+* **`train/` & `val/`**: Cropped `1024 × 1024` RGB patches (`images/`) paired with identically named binary canopy masks (`masks/`).
+* **`test/`**: Full-scene plot orthomosaics and global ground-truth masks stored directly without subfolders for full-scene sliding-window evaluation.
+* **`P4/`**: Zhangzhou Plot 4 orchard data used for downstream phenotypic trait extraction and exploratory yield prediction (standalone segmentation test results on `P4` are not separately reported in the paper).
+* **GeoTIFF & 3D Point Clouds**: Due to GitHub Releases file size limits, `dataset.zip` contains `.png` imagery and masks only. Raw GeoTIFF orthomosaics (`.tif`) and 3D `.las` point clouds are available upon reasonable request.
+
 ## 🚀 Quick Start
 
 ### Option 1: Launch the Graphical User Interface (GUI)
