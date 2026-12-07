@@ -174,6 +174,8 @@ python step9_yield_infer.py
 
 This project builds upon and integrates several outstanding open-source repositories:
 
+* [Ultralytics YOLO](https://github.com/ultralytics/ultralytics)
 * [Segment Anything (SAM)](https://github.com/facebookresearch/segment-anything)
 * [SAM 3](https://github.com/facebookresearch/sam3)
+* [SAM3-LoRA](https://github.com/Sompote/SAM3_LoRA)
 
